@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>lv.martinsz.MemoryBlocks</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>LicenseRef-proprietary</project_license>
+  <name>Memory Blocks</name>
+  <summary>Find the matching pairs of tiles</summary>
+  <developer id="lv.martinsz"><name>Martins</name></developer>
+  <description>
+    <p>
+      A recreation for GNOME of Memory Blocks from the 1991 Symantec Game Pack. Turn over two
+      tiles at a time and remember the pictures until every pair has been found.
+    </p>
+    <ul>
+      <li>Little and big boards</li>
+      <li>One player against the clock, or two players taking turns</li>
+      <li>High scores for the fastest times and the fewest pairs flipped</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">lv.martinsz.MemoryBlocks.desktop</launchable>
+  <url type="homepage">https://martinsz.lv</url>
+  <content_rating type="oars-1.1"/>
+  <releases>
+    <release version="1.0.0" date="2026-12-22"><description><p>First release.</p></description></release>
+  </releases>
+</component>

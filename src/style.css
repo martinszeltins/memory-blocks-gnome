@@ -1,0 +1,4 @@
+.scores > label { padding: 0 6px; font-weight: bold; }
+.scores > box { padding: 6px; }
+.score { padding: 4px 6px; border: 1px solid transparent; border-radius: 6px; }
+.new-score { border-color: var(--accent-bg-color); background: color-mix(in srgb, var(--accent-bg-color) 12%, transparent); }

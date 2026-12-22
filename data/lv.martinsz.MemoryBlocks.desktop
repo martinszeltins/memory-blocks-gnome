@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Memory Blocks
+Comment=Find the matching pairs of tiles
+Exec=memory-blocks
+Icon=lv.martinsz.MemoryBlocks
+Categories=Game;LogicGame;
+Keywords=memory;pairs;tiles;concentration;symantec;
+StartupNotify=true
+Terminal=false

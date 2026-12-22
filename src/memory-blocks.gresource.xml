@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/lv/martinsz/MemoryBlocks">
+    <file>assets/color.png</file>
+    <file>assets/mono.png</file>
+    <file preprocess="xml-stripblanks">menu.ui</file>
+    <file>style.css</file>
+  </gresource>
+</gresources>

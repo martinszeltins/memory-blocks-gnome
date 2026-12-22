@@ -1,0 +1,24 @@
+{
+    "id" : "lv.martinsz.MemoryBlocks",
+    "runtime" : "org.gnome.Platform",
+    "runtime-version" : "51",
+    "sdk" : "org.gnome.Sdk",
+    "command" : "memory-blocks",
+    "finish-args" : [
+        "--share=ipc",
+        "--socket=fallback-x11",
+        "--socket=wayland",
+        "--device=dri"
+    ],
+    "modules" : [
+        {
+            "name" : "memory-blocks",
+            "builddir" : true,
+            "buildsystem" : "meson",
+            "run-tests" : true,
+            "sources" : [
+                { "type" : "dir", "path" : ".", "skip" : ["build", "build-dir", ".flatpak-builder", "repo"] }
+            ]
+        }
+    ]
+}
